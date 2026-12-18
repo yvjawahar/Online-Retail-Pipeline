@@ -1,0 +1,12 @@
+pipeline:
+  name: online_retail_pipeline
+  schedule: "0 3 * * *"
+  catchup: false
+  project_dir: /path/to/project
+  db_path: /path/to/project/data/project.db
+  excel_path: /path/to/project/data/Online Retail.xlsx
+  sheet_name: "Online Retail"
+
+quality_checks:
+  min_total_rows: 1
+  max_null_customer_ratio: 0.50

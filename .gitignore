@@ -8,3 +8,4 @@ data/*.db
 data/*.xlsx
 *.csv
 .DS_Store
+!data/project.db
